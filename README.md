@@ -69,33 +69,17 @@ Arabic and English, both complete, right-to-left and left-to-right, dark and lig
 </tr>
 </table>
 
-## How it compares
+## What makes XPO different
 
-The market splits in two. International tools are mature and English-first, built around Windows clients and game libraries. The Arabic tools built for Egypt and the Gulf are close to the local way of working and several of them already work offline. XPO sits in the second group, with a browser-based system and a desktop shell.
+Four things worth knowing, with the vendors' own public pages (December 2026) as the reference where the comparison is theirs: [HandyCafe](https://handycafe.com/en/features), [iCafeCloud](https://www.icafecloud.com/), [Waqtak / وقتك](https://waqtak.app/) and [PlayMasr](https://playmasr.com/).
 
-Everything below is from the vendors' own public pages (December 2026). Where a competitor is stronger, it says so.
+**Cameras inside the same system.** XPO lists the venue's cameras beside its devices and sessions: Wi-Fi, DVR/NVR, cloud and RTSP cameras, per venue. None of the four lists camera support on its public pages.
 
-| | **XPO** | [HandyCafe](https://handycafe.com/en/features) | [iCafeCloud](https://www.icafecloud.com/) | [وقتك / Waqtak](https://waqtak.app/) | [PlayMasr](https://playmasr.com/) |
-|---|---|---|---|---|---|
-| Interface | Arabic **and** English, both complete, RTL | English-first, Arabic in some materials | English-first | Arabic | Arabic |
-| Where it runs | Browser + Windows desktop app | Windows client on each PC | Windows client + cloud panel | Local install | Local install |
-| Works with no internet | Yes — screens cached, writes queued and synced | Local network, licence checks online | Cloud-first | Yes | Yes |
-| PC sessions and billing | Yes | Yes | Yes | Yes | Yes |
-| PlayStation power / rest control | No | **Yes** — console switched on and put to rest | Console TV screen | **Yes** — timer over the game, game frozen at time-up | **Yes** — screen control |
-| Game library and shared licence pool | No | No | **Yes** | No | No |
-| Billiards tables | No | No | No | **Yes** | No |
-| Point of sale and stock | Yes | Yes | Yes | Yes | Yes |
-| Shifts with cash count | Yes | Yes | Yes | Yes | Yes |
-| Customer accounts and wallet | Yes (Pro and Business) | Yes | Yes (member portal, app, kiosk) | Partly | Yes |
-| Cameras inside the system | **Yes** — Wi-Fi, DVR/NVR, cloud and RTSP cameras listed per venue | No | No | No | No |
-| Multi-branch | Yes — Business plan, five branches | Zones, one venue | Multi-venue | Several venues | Several venues |
-| Staff permissions | Yes — per section | Yes | Yes | Yes | Yes |
-| Player-facing app or kiosk | No | No | **Yes** — member app, kiosk, TV lock screen | No | No |
-| Pricing model | Monthly per venue, device and camera caps per plan | Monthly per PC | Per venue | Per venue | Per venue |
+**Arabic and English, both complete.** Every screen exists in both languages, right-to-left and left-to-right, and the language follows the person from the landing page into the system. HandyCafe is English-first with Arabic in some materials and iCafeCloud is English-first; Waqtak and PlayMasr are in Arabic.
 
-**What XPO does that the others in this table do not:** cameras managed inside the same system as the sessions and the till, and a complete Arabic *and* English interface in one product rather than one language with translations bolted on.
+**A browser first, a desktop app when you want one.** The till opens in any browser on the counter PC, and the owner reads the day from a phone without installing anything. The Windows app is there for the machine at the counter. HandyCafe and iCafeCloud put a Windows client on each PC, and Waqtak and PlayMasr are local installs.
 
-**What XPO does not do yet, stated plainly:** it does not switch PlayStation consoles on or off, it does not pool game licences, it does not run billiards tables, and it has no player-facing app or self-service kiosk. Venues that need console power control or a game library should look at HandyCafe, iCafeCloud or Waqtak.
+**A licence that never outlives the subscription.** The venue gets a code, enters it once, and it is bound to that machine and checked offline against a signed token. It is not a perpetual key that keeps working after the subscription stops.
 
 ## Plans
 
