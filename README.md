@@ -52,20 +52,20 @@ Arabic and English, both complete, right-to-left and left-to-right, dark and lig
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/02-dashboard.png" alt="Device dashboard"><br><sub><b>Dashboard</b> — every PC, PS4 and PS5 with its state and a start button</sub></td>
-<td width="50%"><img src="docs/screenshots/03-mart.png" alt="Point of sale"><br><sub><b>Point of sale</b> — items on the left, the running cart on the right</sub></td>
+<td width="50%"><img width="480" src="docs/screenshots/02-dashboard.png" alt="Device dashboard"><br><sub><b>Dashboard</b> — every PC, PS4 and PS5 with its state and a start button</sub></td>
+<td width="50%"><img width="480" src="docs/screenshots/03-mart.png" alt="Point of sale"><br><sub><b>Point of sale</b> — items on the left, the running cart on the right</sub></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/04-reports.png" alt="Reports"><br><sub><b>Reports</b> — revenue, sessions, hours, per-device breakdown, print and PDF</sub></td>
-<td><img src="docs/screenshots/05-cameras.png" alt="Cameras"><br><sub><b>Cameras</b> — the venue's cameras beside the devices</sub></td>
+<td><img width="480" src="docs/screenshots/04-reports.png" alt="Reports"><br><sub><b>Reports</b> — revenue, sessions, hours, per-device breakdown, print and PDF</sub></td>
+<td><img width="480" src="docs/screenshots/05-cameras.png" alt="Cameras"><br><sub><b>Cameras</b> — the venue's cameras beside the devices</sub></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/07-dashboard-arabic.png" alt="Dashboard in Arabic"><br><sub><b>Arabic, right to left</b> — the same dashboard</sub></td>
-<td><img src="docs/screenshots/08-mart-arabic.png" alt="Point of sale in Arabic"><br><sub><b>Arabic point of sale</b> — same screen, Arabic interface</sub></td>
+<td><img width="480" src="docs/screenshots/07-dashboard-arabic.png" alt="Dashboard in Arabic"><br><sub><b>Arabic, right to left</b> — the same dashboard</sub></td>
+<td><img width="480" src="docs/screenshots/08-mart-arabic.png" alt="Point of sale in Arabic"><br><sub><b>Arabic point of sale</b> — same screen, Arabic interface</sub></td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/01-landing.png" alt="Landing page"><br><sub><b>Landing page</b> — plans and sign-up</sub></td>
-<td><img src="docs/screenshots/06-settings.png" alt="Settings"><br><sub><b>Settings</b> — devices, categories, staff, password</sub></td>
+<td><img width="480" src="docs/screenshots/01-landing.png" alt="Landing page"><br><sub><b>Landing page</b> — plans and sign-up</sub></td>
+<td><img width="480" src="docs/screenshots/06-settings.png" alt="Settings"><br><sub><b>Settings</b> — devices, categories, staff, password</sub></td>
 </tr>
 </table>
 
