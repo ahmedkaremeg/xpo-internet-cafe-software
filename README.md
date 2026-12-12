@@ -1,27 +1,45 @@
-<img src="docs/banner.png" alt="XPO — internet cafe, cyber cafe and PlayStation lounge management" width="100%">
+<h1 align="center">XPO</h1>
 
-# XPO
-
-**Management software for internet cafés, cyber cafés, gaming lounges and PlayStation halls.**
-Sessions, point of sale, stock, shifts, reports, cameras and customer wallets in one place — Arabic-first, fully bilingual, and it keeps taking money when the internet drops.
-
-![XPO in use: starting a session, ringing up a sale, reading the report](docs/demo.gif)
-
-<p>
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000?style=flat-square">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square">
-  <img alt="Postgres" src="https://img.shields.io/badge/PostgreSQL-Prisma-336791?style=flat-square">
-  <img alt="Arabic and English" src="https://img.shields.io/badge/UI-Arabic%20%2B%20English-10b981?style=flat-square">
-  <img alt="Offline first" src="https://img.shields.io/badge/offline-first-yes-2563eb?style=flat-square">
+<p align="center">
+  <strong>The whole internet café on one screen.</strong><br>
+  PCs and consoles, sessions, the cashier, the mart, stock, shifts, reports and cameras, in one system, in Arabic and English, online and offline.
 </p>
 
----
+<p align="center">
+  <a href="https://xpo-copy.vercel.app"><strong>Website and plans</strong></a> ·
+  <a href="#install-the-windows-app">Install the Windows app</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#العربية">العربية</a>
+</p>
 
-## What it is
+<p align="center">
+  <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011%20·%2064--bit-0078d4?style=flat-square">
+  <img alt="Arabic and English" src="https://img.shields.io/badge/UI-Arabic%20%2B%20English-10b981?style=flat-square">
+  <img alt="Works offline" src="https://img.shields.io/badge/offline-yes-2563eb?style=flat-square">
+  <img alt="Built with Rust" src="https://img.shields.io/badge/till-Rust%20%2B%20Tauri-b7410e?style=flat-square">
+  <img alt="Online system on Next.js" src="https://img.shields.io/badge/online-Next.js-000000?style=flat-square">
+</p>
 
-XPO runs the counter of a gaming venue. A cashier opens a device, the clock runs, the player orders a drink, the bill is one number, the shift closes with the drawer counted, and the owner reads the day from a phone.
+<p align="center">
+  <img src="docs/hero.png" alt="XPO at the counter: every PC and PlayStation with its live timer, the charge so far and the mart items on the same screen" width="100%">
+</p>
 
-It is a web application. It runs in any browser on the counter PC, the owner's laptop or a phone, and it also ships as a Windows desktop app for the till itself. Both talk to the same account.
+## See it in action
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Ringing up a sale and closing the day in the XPO Windows app" width="100%">
+</p>
+
+A sale at the counter, then the end of the shift with the drawer counted and the report written.
+
+## What XPO is
+
+XPO runs the counter of a gaming venue. A cashier opens a PC or a PlayStation, the clock runs, the player orders a tea, the bill is one number, the shift closes with the drawer counted, and the owner reads the day from a phone.
+
+It is two parts that share one account:
+
+- **The Windows app for the till.** Installed on the counter PC, it starts fullscreen and keeps taking money with no internet at all.
+- **The online system in the browser.** The same shop from the owner's phone or laptop: the devices, the reports, the staff, the plan.
 
 ## Who it is for
 
@@ -30,103 +48,141 @@ It is a web application. It runs in any browser on the counter PC, the owner's l
 - Gaming lounges that also sell drinks, snacks and hourly packages
 - Owners running more than one branch
 
-## What it does
+## Everything in the system
 
 | | |
 |---|---|
-| **Sessions** | Start a PC, PS4 or PS5 session as continuous (stop when the customer leaves) or timed. Live elapsed time, remaining time, overtime with an alarm the cashier can mute per device or all at once. |
-| **Point of sale** | Ring up items from the counter or straight onto a running session. Cash received, change due, receipt printed or shown on screen. |
-| **Stock** | Product list with units, prices and stock counts. Adding an item to a session deducts it. Low-stock and out-of-stock states are visible before the customer asks. |
-| **Shifts** | Open a shift, close it, count the drawer, and get a shift report that can be printed or downloaded. Every sale and session belongs to a shift. |
-| **Reports** | Revenue, sessions, hours played, device charges, mart revenue, per-device breakdown, per-shift export, date range. Print output is always white, even in dark mode. |
-| **Customers and wallet** | Customer records with balances, top-ups and packages, and paying a session or a sale from the wallet. |
-| **Cameras** | Cameras listed next to the devices with their connection type (Wi-Fi, DVR/NVR, cloud, RTSP), live view where the stream is a web stream, and one click to open the rest. |
-| **Employees** | Staff accounts with per-section permissions: dashboard, devices, mart, reports, chat, cameras, mart editing. The plan caps how many users an account may have. |
-| **Branches** | Each branch is its own account with its own devices, staff, stock and reports. The Business plan covers five branches. |
-| **Offline** | The cashier screens are cached on the device, so the till opens and works with no internet. Sessions, sales and shift closes are queued on the device and go to the server by themselves when the connection returns. |
-| **Licensing** | Each venue gets a licence code, entered once on the machine and bound to it. It is checked offline against a signed token and never outlives the subscription. |
+| **Devices** | PCs, PS4 and PS5 stations as cards, each with its own rate, a multi-player rate for consoles, a tag when a station is special, and a maintenance state. |
+| **Sessions** | Open or timed. Live elapsed time, remaining time, and overtime with an alarm the cashier can mute for one device or for all of them. |
+| **The bill** | Device time plus everything the player ordered, one total, with cash received and change due. |
+| **Mart and stock** | Products with units, prices and stock counts. Every sale takes from the stock, and restock, count and adjustment are recorded and appear in the reports. |
+| **Shifts** | Open a shift, take sales, close it with the drawer counted. The shift report says who opened it, who closed it, what was sold, what was added to the stock, and what should be in the drawer. |
+| **Reports** | Revenue, sessions, hours, device and mart revenue, a per-device breakdown, items sold and stock added. Per shift, per day, or over any range you pick, printed or saved as a PDF file. |
+| **Customers and wallet** | Customer records with a balance, top-ups, time packages, and paying a session or a sale from the wallet or from the package minutes. |
+| **Staff** | Accounts with a permission per section, and edits to the mart locked until an admin allows them. |
+| **Cameras** | The venue's cameras listed next to the devices with their connection type (Wi-Fi, DVR/NVR, cloud, RTSP), and the stream opened from the same screen. |
+| **Two languages, two themes** | Arabic and English, both complete, right to left and left to right, light and dark. The choice follows the person. |
+| **Licence** | A code entered once on the machine and bound to it, checked offline, and it does not outlive the subscription. |
 
-### The interface
-
-Arabic and English, both complete, right-to-left and left-to-right, dark and light. The language and the theme follow the person from the landing page into the system.
+## Screenshots
 
 <table>
 <tr>
-<td width="50%"><img width="480" src="docs/screenshots/02-dashboard.png" alt="Device dashboard"><br><sub><b>Dashboard</b> — every PC, PS4 and PS5 with its state and a start button</sub></td>
-<td width="50%"><img width="480" src="docs/screenshots/03-mart.png" alt="Point of sale"><br><sub><b>Point of sale</b> — items on the left, the running cart on the right</sub></td>
+<td width="50%"><img src="docs/dashboard-ar.png" alt="Device dashboard in Arabic"><br><sub><b>Dashboard, Arabic.</b> Every station, its state, its timer and its running total.</sub></td>
+<td width="50%"><img src="docs/pos-en.png" alt="Point of sale in English"><br><sub><b>Point of sale.</b> The products, the cart, cash received and the change due.</sub></td>
 </tr>
 <tr>
-<td><img width="480" src="docs/screenshots/04-reports.png" alt="Reports"><br><sub><b>Reports</b> — revenue, sessions, hours, per-device breakdown, print and PDF</sub></td>
-<td><img width="480" src="docs/screenshots/05-cameras.png" alt="Cameras"><br><sub><b>Cameras</b> — the venue's cameras beside the devices</sub></td>
+<td><img src="docs/pos-ar.png" alt="Point of sale in Arabic"><br><sub><b>The same till in Arabic.</b> Right to left, same screen, same speed.</sub></td>
+<td><img src="docs/session-invoice-ar.png" alt="Closing a session with its invoice"><br><sub><b>Closing a session.</b> The time, the rate, the items and the total on one invoice.</sub></td>
 </tr>
 <tr>
-<td><img width="480" src="docs/screenshots/07-dashboard-arabic.png" alt="Dashboard in Arabic"><br><sub><b>Arabic, right to left</b> — the same dashboard</sub></td>
-<td><img width="480" src="docs/screenshots/08-mart-arabic.png" alt="Point of sale in Arabic"><br><sub><b>Arabic point of sale</b> — same screen, Arabic interface</sub></td>
+<td><img src="docs/stock-ar.png" alt="Stock and products"><br><sub><b>Stock.</b> Every item with its price, its count, and what ran out.</sub></td>
+<td><img src="docs/reports-ar.png" alt="Reports"><br><sub><b>Reports.</b> Revenue, sessions, hours, a per-device breakdown, print or PDF.</sub></td>
 </tr>
 <tr>
-<td><img width="480" src="docs/screenshots/01-landing.png" alt="Landing page"><br><sub><b>Landing page</b> — plans and sign-up</sub></td>
-<td><img width="480" src="docs/screenshots/06-settings.png" alt="Settings"><br><sub><b>Settings</b> — devices, categories, staff, password</sub></td>
+<td><img src="docs/shift-report-ar.png" alt="Shift report"><br><sub><b>Closing a shift.</b> What was sold, what was added, and the drawer counted.</sub></td>
+<td><img src="docs/customers-ar.png" alt="Customers and wallet"><br><sub><b>Customers and wallet.</b> Balances, top-ups and time packages.</sub></td>
 </tr>
 </table>
 
-## What makes XPO different
+## Online and offline
 
-Four things worth knowing, with the vendors' own public pages (December 2026) as the reference where the comparison is theirs: [HandyCafe](https://handycafe.com/en/features), [iCafeCloud](https://www.icafecloud.com/), [Waqtak / وقتك](https://waqtak.app/) and [PlayMasr](https://playmasr.com/).
+The till does not wait for the internet. Sessions, sales, stock and shift closes are written to a database on the shop's own PC, so the counter keeps working when the connection drops, which is exactly the moment a café cannot afford to stop.
 
-**Cameras inside the same system.** XPO lists the venue's cameras beside its devices and sessions: Wi-Fi, DVR/NVR, cloud and RTSP cameras, per venue. None of the four lists camera support on its public pages.
+What happened while it was offline is queued on the device and goes up to the online system by itself when the connection returns. Coming down is deliberate: the shop's list of devices, products, customers and cameras arrives when it is asked for, with a preview of what will be added before anything is written, so a device that is locked online never appears open on the till.
 
-**Arabic and English, both complete.** Every screen exists in both languages, right-to-left and left-to-right, and the language follows the person from the landing page into the system. HandyCafe is English-first with Arabic in some materials and iCafeCloud is English-first; Waqtak and PlayMasr are in Arabic.
+## Install the Windows app
 
-**A browser first, a desktop app when you want one.** The till opens in any browser on the counter PC, and the owner reads the day from a phone without installing anything. The Windows app is there for the machine at the counter. HandyCafe and iCafeCloud put a Windows client on each PC, and Waqtak and PlayMasr are local installs.
+The app comes with the account. Ask for it and we send you the installer.
 
-**A licence that never outlives the subscription.** The venue gets a code, enters it once, and it is bound to that machine and checked offline against a signed token. It is not a perpetual key that keeps working after the subscription stops.
+1. Run the setup file. It installs for the user who is signed in, so the cashier's Windows account does not need administrator rights.
+2. Windows shows a SmartScreen warning because the installer is not signed with a paid certificate yet. Choose **More info**, then **Run anyway**.
+3. The installer asks one question: should the till start with Windows? Answer either way. You can change it later in الإعدادات / Settings.
+4. Open XPO and enter the licence code we gave you. It is checked on the machine and kept there, so the app opens with no internet.
+5. Add your devices and their rates, your products, and your staff. Then open a shift and start selling.
+
+**System requirements**
+
+| | |
+|---|---|
+| Windows | **Windows 10 or Windows 11, 64-bit** |
+| Not supported | Windows 7, Windows 8 and 8.1, and 32-bit Windows of any version |
+| Runtime | WebView2. Windows 11 has it, and the installer carries it, so a machine without it still installs, even with no internet |
+| Disk and memory | A small app. The shop's data is one local database file |
+| Display | 1280×800 or larger, fullscreen by default |
+
+Uninstalling removes the program, its Start menu shortcut and its entry in Programs and Features. **The shop's data is kept** in `%APPDATA%\app.xpo.rustdemo` unless you tick the box that asks to delete it, because losing a shop's records is worse than leaving a folder behind.
 
 ## Plans
 
-Monthly, in Egyptian pounds, from the public price list. A 15-day trial needs no card.
+Monthly or yearly, in Egyptian pounds, from the public price list. Yearly gives two months free, and a 15-day trial needs no card.
 
-| Plan | Devices | Cameras | Users | Customers and wallet | Branches |
-|---|---|---|---|---|---|
-| **Basic** — 449 | 14 | 2 | 1 | — | 1 |
-| **Pro** — 699 | 30 | 8 | 2 | Yes | 1 |
-| **Business** — 1,149 | unlimited | 40 | 3 | Yes | 5 |
+| Plan | Devices | Cameras | Users | Branches |
+|---|---|---|---|---|
+| **Basic** · 449 / month · 4,490 / year | up to 14 | up to 2 | 1 | 1 |
+| **Pro** · 699 / month · 6,990 / year | up to 30 | up to 8 | 2 | 1 |
+| **Business** · 1,149 / month · 11,490 / year | unlimited | up to 40 | 3 | up to 5 |
 
-There is also a 90-day offer at 1,199.
+Customers and the wallet are on Pro and above. Per-staff permissions and the support chat inside the system are on Pro and above too. If a plan goes down, the extra devices stay in the list, greyed out, and the owner picks once which ones keep running. Nothing is deleted. The full list is on the [website](https://xpo-copy.vercel.app).
 
 ## Built with
 
-Next.js 16 and React 19 on the App Router, TypeScript, Tailwind CSS 4, PostgreSQL through Prisma, `next-intl` for the two languages, Auth.js for sign-in, an Electron shell for the Windows till, and a service worker for the offline screens. Licences are Ed25519-signed tokens checked on the device, so the till opens with no network and cannot be extended by moving the Windows clock.
+**The till is Rust, with Tauri.** The counter is the one place where waiting costs money: a sale has to land the moment the cashier presses the button. Rust gives a native window with no browser engine to boot, no garbage collector to pause mid-sale, and a small, quiet process on a PC that is also running games. The shop lives in one SQLite file on that machine, so a sale is a local write, not a request that can time out. Tauri keeps the window thin: the interface is the same web UI the online system uses, drawn by the WebView2 runtime Windows already has.
 
-## About this repository
+**The online system is Next.js and React, with PostgreSQL.** The owner opens it on a phone, often on a slow connection, so the pages are rendered on the server and shipped small. One codebase serves the dashboard, the reports and the plans, and it speaks Arabic and English from the same components the desktop app uses, so the two stay in step instead of drifting apart.
 
-This repository is the presentation of the product, not its source. The application code is private. Screenshots and the animation are taken from the running application.
+Staff can sign in with no internet: the portal issues a signed login grant, and the app verifies its Ed25519 signature on the machine before letting anyone in. The till's own access is a lease with an end date, and if the machine's clock disagrees with the last check or the lease runs out, the app asks to verify again instead of opening.
+
+## Built to be quick at the counter
+
+Most of the work in the till is the work that removes steps from a cashier's day:
+
+- One screen for the floor. Every station, its state, its timer and its running total, with the button that starts or ends a session right there.
+- The bill is one number. Device time and everything the player ordered are added as they happen, so closing a session is a confirmation, not a calculation.
+- Enter works where it should. The licence screen and the sign-in screen submit from the keyboard, like any form.
+- Every PDF is a real file. Reports and shift reports save straight to the Downloads folder with one click, with no print dialog to fight and no "Save as PDF" detour.
+- The drawer is checked by the system. The shift report says what should be in the drawer, so a difference is visible before the cashier goes home.
+- The till opens ready: fullscreen on the counter PC, and it starts with Windows if the shop asked for that.
+- Nothing is lost on a bad night. What happened offline is queued and sent when the connection is back, and the same numbers appear in the reports either way.
 
 ---
 
 <div dir="rtl" align="right">
 
-## بالعربي
+<h2 id="العربية">العربية</h2>
 
-**XPO** نظام إدارة للكافيهات وصالات البلايستيشن ومحلات السيبر: الجلسات، الكاشير، المخزن، الورديات، التقارير، الكاميرات، ومحافظ العملاء — في مكان واحد. عربي بالكامل، وإنجليزي بالكامل، وبيشتغل لما النت يقطع.
+**XPO** نظام إدارة للسايبرات وصالات البلاي‌ستيشن: الأجهزة والجلسات، الكاشير والمتجر، المخزون، الورديات، التقارير، الكاميرات، ومحافظ العملاء، في نظام واحد، بالعربية والإنجليزية، ويعمل مع الإنترنت وبدونه.
 
-**لمين؟** محلات السيبر والكافيهات اللي فيها أجهزة كمبيوتر، وصالات البلايستيشن ٤ و٥، والجيمنج لاونج اللي بيبيع مشروبات وسناكس، وأصحاب الفروع المتعددة.
+**لمن؟** لأصحاب السايبرات ومقاهي الإنترنت التي فيها صفوف من أجهزة الكمبيوتر، وصالات البلاي‌ستيشن ٤ و٥، وصالات الألعاب التي تبيع المشروبات والسناكس، ولمن يدير أكثر من فرع.
 
-**أهم اللي بيعمله:**
+**نظامان بحساب واحد:**
 
-- **الجلسات:** تفتح جهاز كمبيوتر أو بلايستيشن جلسة مفتوحة أو بوقت محدد، والوقت المنقضي والمتبقي قدام الكاشير، وتنبيه لما الوقت يخلص تقدر تكتمه لجهاز واحد أو للكل.
-- **الكاشير والمخزن:** تبيع من الكاشير أو تضيف الأوردر على الجلسة، والمخزون بينقص لوحده، والباقي والمستلم بيتحسبوا.
-- **الورديات:** تفتح وردية وتقفلها بجرد الدرج، وتطلع تقرير الوردية مطبوع أو محمّل.
-- **التقارير:** الإيراد، عدد الجلسات، الساعات، إيراد المتجر، تفصيل كل جهاز، ومدة تختارها بنفسك. الطباعة بيضاء دايماً.
-- **العملاء والمحفظة:** رصيد العميل، الشحن، الباقات، والدفع من المحفظة.
-- **الكاميرات:** كاميرات المحل جوه النظام نفسه بأنواع الاتصال المختلفة (واي فاي، DVR، كلاود، RTSP).
-- **الموظفون:** حساب لكل موظف بصلاحيات لكل قسم، والباقة بتحدد عدد المستخدمين.
-- **الفروع:** كل فرع حساب لوحده بأجهزته وموظفيه ومخزنه وتقاريره، وباقة الأعمال بتغطي خمس فروع.
-- **بدون إنترنت:** شاشات الكاشير متخزنة على الجهاز، فالتل يفتح ويشتغل والنت مقطوع، وكل جلسة أو بيعة أو قفل وردية بتتسجل على الجهاز وتطلع للسيرفر لوحدها أول ما النت يرجع.
-- **الترخيص:** كود لكل محل، بيتكتب مرة على الجهاز وبيتربط بيه، وبيتأكد منه بدون إنترنت، وبيقف في نفس يوم انتهاء الاشتراك.
+- **تطبيق ويندوز للكاشير:** يُثبَّت على جهاز الكاشير، ويفتح بملء الشاشة، ويستمر في البيع دون إنترنت إطلاقاً.
+- **النظام على الإنترنت:** المتجر نفسه من هاتف المالك أو حاسبه: الأجهزة، والتقارير، والموظفون، والباقة.
 
-**المقارنة بصراحة:** في السوق برامج أقوى في حاجات معينة — HandyCafe وWaqtak بيشغلوا ويقفلوا البلايستيشن نفسه، وiCafeCloud عنده مكتبة ألعاب وتراخيص مشتركة وتطبيق للاعبين، ووقتك عنده طاولات بلياردو. XPO مش بيعمل الحاجات دي. اللي بيميزه إن الكاميرات جوه نفس النظام، وإن العربي والإنجليزي كاملين في نفس المنتج، وإنه ويب + تطبيق ويندوز مش برنامج ويندوز بس.
+**ما يفعله النظام:**
 
-**الباقات:** أساسية ٤٤٩، احترافية ٦٩٩، أعمال ١,١٤٩ جنيه شهرياً، وتجربة ١٥ يوم.
+- **الأجهزة:** أجهزة الكمبيوتر والبلاي‌ستيشن كبطاقات، لكل جهاز سعره، وسعر خاص للعب الجماعي، وحالة صيانة، ووسم للجهاز المميز.
+- **الجلسات:** جلسة مفتوحة أو بوقت محدد، مع الوقت المنقضي والمتبقي، وحساب الوقت الإضافي، وتنبيه يمكن كتمه لجهاز واحد أو للجميع.
+- **الفاتورة:** وقت الجهاز مع كل ما طلبه اللاعب في رقم واحد، مع المبلغ المستلم والباقي.
+- **المتجر والمخزون:** أصناف بأسعارها ووحداتها وأرصدتها، وكل بيعة تخصم من المخزون، والتوريد والجرد والتسويات مسجلة وتظهر في التقارير.
+- **الورديات:** تفتح وردية وتسجل المبيعات وتغلقها بجرد الدرج، وتقرير الوردية يوضح من فتحها ومن أغلقها وما بِيع وما أُضيف إلى المخزون وما يجب أن يكون في الدرج.
+- **التقارير:** الإيراد، والجلسات، والساعات، وإيراد الأجهزة والمتجر، وتفصيل لكل جهاز، والأصناف المباعة، والمخزون المضاف، لكل وردية أو ليوم أو لفترة تختارها، مطبوعة أو محفوظة في ملف PDF.
+- **العملاء والمحفظة:** بيانات العملاء وأرصدتهم، والشحن، وباقات الوقت، والدفع من المحفظة أو من دقائق الباقة.
+- **الموظفون:** حساب لكل موظف بصلاحية لكل قسم، وتعديل المتجر مقفول حتى يسمح به المسؤول.
+- **الكاميرات:** كاميرات المحل بجانب الأجهزة مع نوع الاتصال (واي فاي، أو DVR/NVR، أو سحابة، أو RTSP)، وفتح البث من الشاشة نفسها.
+- **العربية والإنجليزية، والوضعان الفاتح والداكن:** كل شاشة باللغتين، من اليمين إلى اليسار ومن اليسار إلى اليمين، والاختيار يتبع المستخدم.
+- **الترخيص:** كود يُكتب مرة على الجهاز ويُربط به، ويُتحقق منه دون إنترنت، ولا يتجاوز مدة الاشتراك.
+
+**على الإنترنت وبدونه:** يكتب الكاشير كل شيء في قاعدة بيانات على جهاز المحل، فيستمر العمل عند انقطاع الشبكة. وما جرى دون إنترنت يُحفظ في قائمة على الجهاز ويُرسَل إلى النظام على الإنترنت تلقائياً عند عودة الاتصال، ويُنزَّل ما على الخادم عند الطلب مع معاينة قبل الكتابة.
+
+**متطلبات التشغيل:** ويندوز ١٠ أو ويندوز ١١، ٦٤ بت. لا يعمل على ويندوز ٧ أو ٨، ولا على نسخ ٣٢ بت.
+
+**التثبيت:** شغّل ملف الإعداد، واختر «مزيد من المعلومات» ثم «تشغيل على أي حال» عند تحذير SmartScreen لأن الملف غير موقَّع بعد، ثم أدخل كود الترخيص. التثبيت لمستخدم الجهاز فلا يحتاج صلاحيات مدير، ويمكن أن يبدأ البرنامج مع ويندوز إن اخترت ذلك. وإزالة البرنامج تحذف البرنامج واختصاره، وتُبقي بيانات المحل.
+
+**الباقات:** أساسي ٤٤٩ جنيهاً شهرياً (٤٤٩٠ سنوياً)، احترافي ٦٩٩ (٦٩٩٠ سنوياً)، مؤسسات ١١٤٩ (١١٤٩٠ سنوياً)، والاشتراك السنوي يوفّر شهرين، والتجربة ١٥ يوماً. التفاصيل على [الموقع](https://xpo-copy.vercel.app).
+
+**بُني بـ:** تطبيق الكاشير بلغة Rust مع Tauri، لأن الكاشير هو المكان الذي يكون فيه الانتظار خسارة: نافذة أصلية بلا محرك متصفح يُقلع، وكتابة محلية في قاعدة بيانات واحدة على الجهاز، فلا تنتظر البيعة شبكة. والنظام على الإنترنت بـ Next.js وReact مع PostgreSQL، لتُعرض الصفحات من الخادم سريعة على الهاتف، ويتشارك النظامان الواجهة نفسها بالعربية والإنجليزية.
 
 </div>
 
@@ -134,4 +190,8 @@ This repository is the presentation of the product, not its source. The applicat
 
 ## Keywords
 
-`internet cafe software` · `cyber cafe management` · `PlayStation lounge` · `gaming lounge software` · `cafe POS` · `session billing` · `offline-first` · `Arabic RTL` · `Egypt` · `Next.js`
+`internet cafe software` · `cyber cafe management` · `PlayStation lounge` · `gaming lounge software` · `cafe POS` · `session billing` · `offline-first` · `Arabic RTL` · `Egypt` · `Rust` · `Tauri` · `Next.js`
+
+## About this repository
+
+This repository presents the product. The application source is private. The screenshots are taken from the Windows app on a demo venue with made-up names, products and numbers.
