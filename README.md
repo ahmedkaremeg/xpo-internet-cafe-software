@@ -59,7 +59,7 @@ It is two parts that share one account:
 | **Shifts** | Open a shift, take sales, close it with the drawer counted. The shift report says who opened it, who closed it, what was sold, what was added to the stock, and what should be in the drawer. |
 | **Reports** | Revenue, sessions, hours, device and mart revenue, a per-device breakdown, items sold and stock added. Per shift, per day, or over any range you pick, printed or saved as a PDF file. |
 | **Customers and wallet** | Customer records with a balance, top-ups, time packages, and paying a session or a sale from the wallet or from the package minutes. |
-| **Staff** | Accounts with a permission per section, and edits to the mart locked until an admin allows them. |
+| **Staff** | Accounts with a permission per section, and edits to the mart locked until the shop's admin allows them. |
 | **Cameras** | The venue's cameras listed next to the devices with their connection type (Wi-Fi, DVR/NVR, cloud, RTSP), and the stream opened from the same screen. |
 | **Two languages, two themes** | Arabic and English, both complete, right to left and left to right, light and dark. The choice follows the person. |
 | **Licence** | A code entered once on the machine and bound to it, checked offline, and it does not outlive the subscription. |
@@ -131,7 +131,7 @@ Customers and the wallet are on Pro and above. Per-staff permissions and the sup
 
 **The online system is Next.js and React, with PostgreSQL.** The owner opens it on a phone, often on a slow connection, so the pages are rendered on the server and shipped small. One codebase serves the dashboard, the reports and the plans, and it speaks Arabic and English from the same components the desktop app uses, so the two stay in step instead of drifting apart.
 
-Staff can sign in with no internet: the portal issues a signed login grant, and the app verifies its Ed25519 signature on the machine before letting anyone in. The till's own access is a lease with an end date, and if the machine's clock disagrees with the last check or the lease runs out, the app asks to verify again instead of opening.
+Staff can sign in with no internet: the online system issues a signed login grant, and the app verifies its Ed25519 signature on the machine before letting anyone in. The till's own access is a lease with an end date, and if the machine's clock disagrees with the last check or the lease runs out, the app asks to verify again instead of opening.
 
 ## Built to be quick at the counter
 
