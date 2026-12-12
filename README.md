@@ -89,7 +89,7 @@ It is two parts that share one account:
 
 The till does not wait for the internet. Sessions, sales, stock and shift closes are written to a database on the shop's own PC, so the counter keeps working when the connection drops, which is exactly the moment a café cannot afford to stop.
 
-What happened while it was offline is queued on the device and goes up to the online system by itself when the connection returns. Coming down is deliberate: the shop's list of devices, products, customers and cameras arrives when it is asked for, with a preview of what will be added before anything is written, so a device that is locked online never appears open on the till.
+What happened while it was offline is queued on the device and goes up to the online system by itself when the connection returns. Coming down is deliberate: the shop's list of devices, products, customers and cameras arrives when it is asked for, with a preview of what will be added before anything is written.
 
 ## Install the Windows app
 
@@ -127,9 +127,9 @@ Customers and the wallet are on Pro and above. Per-staff permissions and the sup
 
 ## Built with
 
-**The till is Rust, with Tauri.** The counter is the one place where waiting costs money: a sale has to land the moment the cashier presses the button. Rust gives a native window with no browser engine to boot, no garbage collector to pause mid-sale, and a small, quiet process on a PC that is also running games. The shop lives in one SQLite file on that machine, so a sale is a local write, not a request that can time out. Tauri keeps the window thin: the interface is the same web UI the online system uses, drawn by the WebView2 runtime Windows already has.
+**The till is Rust, with Tauri.** The counter is the one place where waiting costs money: a sale has to land the moment the cashier presses the button. Rust gives a native window with no browser engine to boot, no garbage collector to pause mid-sale, and a small, quiet process on a PC that is also running games. The shop lives in one SQLite file on that machine, so a sale is a local write, not a request that can time out. Tauri keeps the window thin: the interface follows the same design as the online system, drawn by the WebView2 runtime Windows already has.
 
-**The online system is Next.js and React, with PostgreSQL.** The owner opens it on a phone, often on a slow connection, so the pages are rendered on the server and shipped small. One codebase serves the dashboard, the reports and the plans, and it speaks Arabic and English from the same components the desktop app uses, so the two stay in step instead of drifting apart.
+**The online system is Next.js and React, with PostgreSQL.** The owner opens it on a phone, often on a slow connection, so the pages are rendered on the server and shipped small. One codebase serves the dashboard, the reports and the plans, and it uses the same screens and the same translations as the desktop app, so the two stay in step.
 
 Staff can sign in with no internet: the online system issues a signed login grant, and the app verifies its Ed25519 signature on the machine before letting anyone in. The till's own access is a lease with an end date, and if the machine's clock disagrees with the last check or the lease runs out, the app asks to verify again instead of opening.
 
@@ -182,7 +182,7 @@ Most of the work in the till is the work that removes steps from a cashier's day
 
 **الباقات:** أساسي ٤٤٩ جنيهاً شهرياً (٤٤٩٠ سنوياً)، احترافي ٦٩٩ (٦٩٩٠ سنوياً)، مؤسسات ١١٤٩ (١١٤٩٠ سنوياً)، والاشتراك السنوي يوفّر شهرين، والتجربة ١٥ يوماً. التفاصيل على [الموقع](https://xpo-copy.vercel.app).
 
-**بُني بـ:** تطبيق الكاشير بلغة Rust مع Tauri، لأن الكاشير هو المكان الذي يكون فيه الانتظار خسارة: نافذة أصلية بلا محرك متصفح يُقلع، وكتابة محلية في قاعدة بيانات واحدة على الجهاز، فلا تنتظر البيعة شبكة. والنظام على الإنترنت بـ Next.js وReact مع PostgreSQL، لتُعرض الصفحات من الخادم سريعة على الهاتف، ويتشارك النظامان الواجهة نفسها بالعربية والإنجليزية.
+**بُني بـ:** تطبيق الكاشير بلغة Rust مع Tauri، لأن الكاشير هو المكان الذي يكون فيه الانتظار خسارة: نافذة أصلية بلا محرك متصفح يُقلع، وكتابة محلية في قاعدة بيانات واحدة على الجهاز، فلا تنتظر البيعة شبكة. والنظام على الإنترنت بـ Next.js وReact مع PostgreSQL، لتُعرض الصفحات من الخادم سريعة على الهاتف، ويتبع النظامان التصميم نفسه والترجمات نفسها بالعربية والإنجليزية.
 
 </div>
 
