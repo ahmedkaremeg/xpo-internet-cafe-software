@@ -60,8 +60,8 @@ It is two parts that share one account:
 | **Reports** | Revenue, sessions, hours, device and mart revenue, a per-device breakdown, items sold and stock added. Per shift, per day, or over any range you pick, printed or saved as a PDF file. |
 | **Customers and wallet** | Customer records with a balance, top-ups, time packages, and paying a session or a sale from the wallet or from the package minutes. |
 | **Staff** | Accounts with a permission per section, and edits to the mart locked until the shop's admin allows them. |
-| **Cameras** | The venue's cameras listed next to the devices with their connection type (Wi-Fi, DVR/NVR, cloud, RTSP), and the stream opened from the same screen. |
-| **Two languages, two themes** | Arabic and English, both complete, right to left and left to right, light and dark. The choice follows the person. |
+| **Cameras** | The venue's cameras listed next to the devices with their connection type (Wi-Fi, DVR/NVR, cloud, RTSP). A web stream opens inside the app; the others open in their own player. |
+| **Two languages, two themes** | Arabic and English, right to left and left to right, light and dark. The choice follows the person. |
 | **Licence** | A code entered once on the machine and bound to it, checked offline, and it does not outlive the subscription. |
 
 ## Screenshots
@@ -105,11 +105,11 @@ The app comes with the account. Ask for it and we send you the installer.
 
 | | |
 |---|---|
-| Windows | **Windows 10 or Windows 11, 64-bit** |
-| Not supported | Windows 7, Windows 8 and 8.1, and 32-bit Windows of any version |
-| Runtime | WebView2. Windows 11 has it, and the installer carries it, so a machine without it still installs, even with no internet |
-| Disk and memory | A small app. The shop's data is one local database file |
-| Display | 1280×800 or larger, fullscreen by default |
+| Windows | **Windows 10 or Windows 11, 64-bit.** |
+| Not supported | Windows 7, Windows 8 and 8.1, and 32-bit Windows of any version. |
+| Runtime | WebView2. Windows 11 already has it. The installer carries the runtime, so a machine without it still installs, even with no internet. |
+| Disk and memory | The program is small. The shop's data is one local database file on that PC. |
+| Display | 1280×800 or larger. The app opens fullscreen by default. |
 
 Uninstalling removes the program, its Start menu shortcut and its entry in Programs and Features. **The shop's data is kept** in `%APPDATA%\app.xpo.rustdemo` unless you tick the box that asks to delete it, because losing a shop's records is worse than leaving a folder behind.
 
@@ -143,7 +143,7 @@ Most of the work in the till is the work that removes steps from a cashier's day
 - Every PDF is a real file. Reports and shift reports save straight to the Downloads folder with one click, with no print dialog to fight and no "Save as PDF" detour.
 - The drawer is checked by the system. The shift report says what should be in the drawer, so a difference is visible before the cashier goes home.
 - The till opens ready: fullscreen on the counter PC, and it starts with Windows if the shop asked for that.
-- Nothing is lost on a bad night. What happened offline is queued and sent when the connection is back, and the same numbers appear in the reports either way.
+- Nothing is lost on a bad night. What happened offline is queued on the device and sent when the connection is back, and the same numbers appear in the reports either way.
 
 ---
 
@@ -171,7 +171,7 @@ Most of the work in the till is the work that removes steps from a cashier's day
 - **العملاء والمحفظة:** بيانات العملاء وأرصدتهم، والشحن، وباقات الوقت، والدفع من المحفظة أو من دقائق الباقة.
 - **الموظفون:** حساب لكل موظف بصلاحية لكل قسم، وتعديل المتجر مقفول حتى يسمح به المسؤول.
 - **الكاميرات:** كاميرات المحل بجانب الأجهزة مع نوع الاتصال (واي فاي، أو DVR/NVR، أو سحابة، أو RTSP)، وفتح البث من الشاشة نفسها.
-- **العربية والإنجليزية، والوضعان الفاتح والداكن:** كل شاشة باللغتين، من اليمين إلى اليسار ومن اليسار إلى اليمين، والاختيار يتبع المستخدم.
+- **العربية والإنجليزية، والوضعان الفاتح والداكن:** الواجهة بالعربية والإنجليزية، من اليمين إلى اليسار ومن اليسار إلى اليمين، والاختيار يتبع المستخدم.
 - **الترخيص:** كود يُكتب مرة على الجهاز ويُربط به، ويُتحقق منه دون إنترنت، ولا يتجاوز مدة الاشتراك.
 
 **على الإنترنت وبدونه:** يكتب الكاشير كل شيء في قاعدة بيانات على جهاز المحل، فيستمر العمل عند انقطاع الشبكة. وما جرى دون إنترنت يُحفظ في قائمة على الجهاز ويُرسَل إلى النظام على الإنترنت تلقائياً عند عودة الاتصال، ويُنزَّل ما على الخادم عند الطلب مع معاينة قبل الكتابة.
