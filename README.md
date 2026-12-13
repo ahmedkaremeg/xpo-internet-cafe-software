@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://xpo-copy.vercel.app"><strong>Website and plans</strong></a> ·
+  <a href="https://xpo-copy.vercel.app"><strong>https://xpo-copy.vercel.app</strong></a> ·
   <a href="#install-the-windows-app">Install the Windows app</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#العربية">العربية</a>
@@ -123,7 +123,9 @@ Monthly or yearly, in Egyptian pounds, from the public price list. Yearly gives 
 | **Pro** · 699 / month · 6,990 / year | up to 30 | up to 8 | 2 | 1 |
 | **Business** · 1,149 / month · 11,490 / year | unlimited | up to 40 | 3 | up to 5 |
 
-Customers and the wallet are on Pro and above. Per-staff permissions and the support chat inside the system are on Pro and above too. If a plan goes down, the extra devices stay in the list, greyed out, and the owner picks once which ones keep running. Nothing is deleted. The full list is on the [website](https://xpo-copy.vercel.app).
+Customers and the wallet are on Pro and above. Per-staff permissions and the support chat inside the system are on Pro and above too. If a plan goes down, the extra devices stay in the list, greyed out, and the owner picks once which ones keep running. Nothing is deleted.
+
+The full price list, the trial and the sign-up are on the website: **https://xpo-copy.vercel.app**
 
 ## Built with
 
@@ -180,7 +182,7 @@ Most of the work in the till is the work that removes steps from a cashier's day
 
 **التثبيت:** شغّل ملف الإعداد، واختر «مزيد من المعلومات» ثم «تشغيل على أي حال» عند تحذير SmartScreen لأن الملف غير موقَّع بعد، ثم أدخل كود الترخيص. التثبيت لمستخدم الجهاز فلا يحتاج صلاحيات مدير، ويمكن أن يبدأ البرنامج مع ويندوز إن اخترت ذلك. وإزالة البرنامج تحذف البرنامج واختصاره، وتُبقي بيانات المحل.
 
-**الباقات:** أساسي ٤٤٩ جنيهاً شهرياً (٤٤٩٠ سنوياً)، احترافي ٦٩٩ (٦٩٩٠ سنوياً)، مؤسسات ١١٤٩ (١١٤٩٠ سنوياً)، والاشتراك السنوي يوفّر شهرين، والتجربة ١٥ يوماً. التفاصيل على [الموقع](https://xpo-copy.vercel.app).
+**الباقات:** أساسي ٤٤٩ جنيهاً شهرياً (٤٤٩٠ سنوياً)، احترافي ٦٩٩ (٦٩٩٠ سنوياً)، مؤسسات ١١٤٩ (١١٤٩٠ سنوياً)، والاشتراك السنوي يوفّر شهرين، والتجربة ١٥ يوماً. القائمة الكاملة والتجربة والتسجيل على الموقع: **https://xpo-copy.vercel.app**
 
 **بُني بـ:** تطبيق الكاشير بلغة Rust مع Tauri، لأن الكاشير هو المكان الذي يكون فيه الانتظار خسارة: نافذة أصلية بلا محرك متصفح يُقلع، وكتابة محلية في قاعدة بيانات واحدة على الجهاز، فلا تنتظر البيعة شبكة. والنظام على الإنترنت بـ Next.js وReact مع PostgreSQL، لتُعرض الصفحات من الخادم سريعة على الهاتف، ويتبع النظامان التصميم نفسه والترجمات نفسها بالعربية والإنجليزية.
 
