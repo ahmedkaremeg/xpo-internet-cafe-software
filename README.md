@@ -32,6 +32,11 @@
 
 A sale at the counter, then the end of the shift with the drawer counted and the report written.
 
+<p align="center">
+  <a href="docs/xpo-demo.mp4"><img src="docs/landing-en-hero.png" alt="Play the demo video" width="70%"></a><br>
+  <a href="docs/xpo-demo.mp4"><b>▶ Watch the demo video</b></a> · the app at the counter, from the first sale to the closed shift.
+</p>
+
 ## What XPO is
 
 XPO runs the counter of a gaming venue. A cashier opens a PC or a PlayStation, the clock runs, the player orders a tea, the bill is one number, the shift closes with the drawer counted, and the owner reads the day from a phone.
@@ -85,6 +90,33 @@ It is two parts that share one account:
 </tr>
 </table>
 
+## The website
+
+The public site is the front door of the product: the plans, the features and the request form, in Arabic and English. These are screenshots of the deployed site, not mockups.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/landing-ar-hero.png" alt="The landing page in Arabic"><br><sub><b>العربية.</b> The whole café, one screen.</sub></td>
+<td width="50%"><img src="docs/landing-en-hero.png" alt="The landing page in English"><br><sub><b>English.</b> The same page, same content.</sub></td>
+</tr>
+<tr>
+<td><img src="docs/landing-ar-features.png" alt="Features section in Arabic"><br><sub><b>What the system does.</b> Every card is a feature that runs today.</sub></td>
+<td><img src="docs/landing-en-pricing.png" alt="Plans in English"><br><sub><b>Plans.</b> Monthly or yearly, and the lowest plan carries four cameras.</sub></td>
+</tr>
+</table>
+
+## What is new in this version
+
+The build attached to the release below is 0.2.4. What it adds over the previous one:
+
+- **Billing in whole pounds.** A session's bill is rounded to the nearest pound, with the half going up, and a session that ran at all costs at least one pound. No piastres in the account: 1.49 is charged 1, 1.50 is charged 2.
+- **The rounding in the report.** Every closed session shows what its minutes were worth exactly, what was charged, and the difference, with the sessions charged more and the sessions charged less added up separately and the net underneath, per shift and per day. Printed reports carry the same numbers.
+- **A camera permission of its own.** Watching the cameras and adding or editing them are two different things now. The cashier keeps the list and the streams; adding, editing and deleting needs a grant the shop's admin gives by name, and the till refuses the write itself, not just hides the button.
+- **Balances as a permission.** Changing a customer's balance needs its own grant, and a cashier without it can file a request that the owner accepts or rejects from the online system, even when the till is offline.
+- **Cash change onto a balance.** The change from a cash payment can go onto the customer's balance instead of back in the drawer.
+- **Arabic refusals.** A refused write now says what to do next in Arabic instead of showing a database error.
+- **A product picker built for landscape,** a refresh key that reloads the screen without losing the cart, and a balance request queue that shows how many operations are waiting to sync.
+
 ## Online and offline
 
 The till does not wait for the internet. Sessions, sales, stock and shift closes are written to a database on the shop's own PC, so the counter keeps working when the connection drops, which is exactly the moment a café cannot afford to stop.
@@ -93,7 +125,7 @@ What happened while it was offline is queued on the device and goes up to the on
 
 ## Install the Windows app
 
-The app comes with the account. Ask for it and we send you the installer.
+Download the installer from the [latest release](../../releases/latest) of this repository, then follow these steps. The app itself needs the licence code of an active subscription, which comes with the account.
 
 1. Run the setup file. It installs for the user who is signed in, so the cashier's Windows account does not need administrator rights.
 2. Windows shows a SmartScreen warning because the installer is not signed with a paid certificate yet. Choose **More info**, then **Run anyway**.
@@ -186,6 +218,10 @@ Most of the work in the till is the work that removes steps from a cashier's day
 **التثبيت:** شغّل ملف الإعداد، واختر «مزيد من المعلومات» ثم «تشغيل على أي حال» عند تحذير SmartScreen لأن الملف غير موقَّع بعد، ثم أدخل كود الترخيص. ولا يفتح الكاشير بدون اشتراك سارٍ: تظهر شاشة بعنوان الموقع وزر يفتحه. التثبيت لمستخدم الجهاز فلا يحتاج صلاحيات مدير، ويمكن أن يبدأ البرنامج مع ويندوز إن اخترت ذلك. وإزالة البرنامج تحذف البرنامج واختصاره، وتُبقي بيانات المحل.
 
 **الباقات:** أساسي ٤٤٩ جنيهاً شهرياً (٤٤٩٠ سنوياً)، احترافي ٦٩٩ (٦٩٩٠ سنوياً)، مؤسسات ١١٤٩ (١١٤٩٠ سنوياً)، والاشتراك السنوي يوفّر شهرين. والتجربة ١٥ يوماً على الموقع دون بطاقة، ولا توجد نسخة تجريبية في تطبيق الكاشير. القائمة الكاملة والتجربة والتسجيل على الموقع: **https://xpo-copy.vercel.app**
+
+**ما الجديد في هذا الإصدار (0.2.4):** الحساب بالجنيه الصحيح: يُقرَّب إلى أقرب جنيه والنصف للأعلى، وأقل جلسة بجنيه واحد، فلا قروش في الحساب (1.49 تصبح 1، و1.50 تصبح 2). والتقارير تعرض لكل جلسة قيمة وقتها بالضبط، وما حُسب فعلاً، والفرق بينهما، مع مجموع الزيادة ومجموع النقص والصافي، ولكل وردية ولكل يوم. وصلاحية مستقلة للكاميرات: المشاهدة شيء والإضافة والتعديل شيء آخر يحتاج إذناً يمنحه المسؤول بالاسم، ويرفض البرنامج الكتابة نفسها لا الزر فقط. وصلاحية مستقلة للأرصدة، وطلب رصيد يُسجَّل على الجهاز دون إنترنت ويقبله المالك أو يرفضه من النظام على الإنترنت. والباقي من الدفع النقدي يمكن تحويله إلى رصيد العميل بدل رده نقداً. ورسائل الرفض صارت بالعربية تشرح ما يجب فعله. واختيار المنتج صار مناسباً للشاشة العرضية، مع مفتاح تحديث للشاشة دون فقدان السلة، وعدّاد يبيّن عدد العمليات المنتظرة للمزامنة.
+
+**التنزيل:** ملف التثبيت في قسم Releases في هذا المستودع، ولا يوجد كود مصدري فيه.
 
 **بُني بـ:** تطبيق الكاشير بلغة Rust مع Tauri، لأن الكاشير هو المكان الذي يكون فيه الانتظار خسارة: نافذة أصلية بلا محرك متصفح يُقلع، وكتابة محلية في قاعدة بيانات واحدة على الجهاز، فلا تنتظر البيعة شبكة. والنظام على الإنترنت بـ Next.js وReact مع PostgreSQL، لتُعرض الصفحات من الخادم سريعة على الهاتف، ويتبع النظامان التصميم نفسه والترجمات نفسها بالعربية والإنجليزية.
 
