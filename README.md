@@ -9,7 +9,9 @@
   <a href="https://xpo-copy.vercel.app"><strong>https://xpo-copy.vercel.app</strong></a> ·
   <a href="#install-the-windows-app">Install the Windows app</a> ·
   <a href="#screenshots">Screenshots</a> ·
-  <a href="#العربية">العربية</a>
+  <a href="#العربية">العربية</a> ·
+  <a href="docs/legal/terms.md">Terms</a> ·
+  <a href="docs/legal/terms.ar.md">الشروط والأحكام</a>
 </p>
 
 <p align="center">
