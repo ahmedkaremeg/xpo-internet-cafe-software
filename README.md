@@ -120,7 +120,7 @@ Monthly or yearly, in Egyptian pounds, from the public price list. Yearly gives 
 
 | Plan | Devices | Cameras | Users | Branches |
 |---|---|---|---|---|
-| **Basic** · 449 / month · 4,490 / year | up to 14 | up to 2 | 1 | 1 |
+| **Basic** · 449 / month · 4,490 / year | up to 14 | up to 4 | 1 | 1 |
 | **Pro** · 699 / month · 6,990 / year | up to 30 | up to 8 | 2 | 1 |
 | **Business** · 1,149 / month · 11,490 / year | unlimited | up to 40 | 3 | up to 5 |
 
