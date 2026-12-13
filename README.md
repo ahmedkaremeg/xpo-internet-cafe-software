@@ -97,9 +97,10 @@ The app comes with the account. Ask for it and we send you the installer.
 
 1. Run the setup file. It installs for the user who is signed in, so the cashier's Windows account does not need administrator rights.
 2. Windows shows a SmartScreen warning because the installer is not signed with a paid certificate yet. Choose **More info**, then **Run anyway**.
-3. The installer asks one question: should the till start with Windows? Answer either way. You can change it later in الإعدادات / Settings.
-4. Open XPO and enter the licence code we gave you. It is checked on the machine and kept there, so the app opens with no internet.
-5. Add your devices and their rates, your products, and your staff. Then open a shift and start selling.
+3. Read the terms and tick the box. The installer shows them in Arabic and English, and it installs nothing until the box is ticked. The version you accepted and the date are kept on the machine, and the app shows them in الإعدادات / Settings.
+4. The installer asks one question: should the till start with Windows? Answer either way. You can change it later in الإعدادات / Settings.
+5. Open XPO and enter the licence code we gave you. It is checked on the machine and kept there, so the app opens with no internet. Without an active subscription the till does not open: it shows a screen with the website address and a button that opens it.
+6. Add your devices and their rates, your products, and your staff. Then open a shift and start selling.
 
 **System requirements**
 
@@ -115,7 +116,7 @@ Uninstalling removes the program, its Start menu shortcut and its entry in Progr
 
 ## Plans
 
-Monthly or yearly, in Egyptian pounds, from the public price list. Yearly gives two months free, and a 15-day trial needs no card.
+Monthly or yearly, in Egyptian pounds, from the public price list. Yearly gives two months free. The 15-day trial is on the website and needs no card; the Windows app itself has no trial, it opens on the licence code of a real subscription.
 
 | Plan | Devices | Cameras | Users | Branches |
 |---|---|---|---|---|
@@ -126,6 +127,8 @@ Monthly or yearly, in Egyptian pounds, from the public price list. Yearly gives 
 Customers and the wallet are on Pro and above. Per-staff permissions and the support chat inside the system are on Pro and above too. If a plan goes down, the extra devices stay in the list, greyed out, and the owner picks once which ones keep running. Nothing is deleted.
 
 The full price list, the trial and the sign-up are on the website: **https://xpo-copy.vercel.app**
+
+**The documents.** The terms you accept when you install are in [`docs/legal/terms.md`](docs/legal/terms.md) in English and [`docs/legal/terms.ar.md`](docs/legal/terms.ar.md) in Arabic, with ready HTML copies beside them for this page. The licence that covers the program is [`docs/legal/LICENSE`](docs/legal/LICENSE). The same documents ship inside the program folder in `legal/`.
 
 ## Built with
 
@@ -180,9 +183,9 @@ Most of the work in the till is the work that removes steps from a cashier's day
 
 **متطلبات التشغيل:** ويندوز ١٠ أو ويندوز ١١، ٦٤ بت. لا يعمل على ويندوز ٧ أو ٨، ولا على نسخ ٣٢ بت.
 
-**التثبيت:** شغّل ملف الإعداد، واختر «مزيد من المعلومات» ثم «تشغيل على أي حال» عند تحذير SmartScreen لأن الملف غير موقَّع بعد، ثم أدخل كود الترخيص. التثبيت لمستخدم الجهاز فلا يحتاج صلاحيات مدير، ويمكن أن يبدأ البرنامج مع ويندوز إن اخترت ذلك. وإزالة البرنامج تحذف البرنامج واختصاره، وتُبقي بيانات المحل.
+**التثبيت:** شغّل ملف الإعداد، واختر «مزيد من المعلومات» ثم «تشغيل على أي حال» عند تحذير SmartScreen لأن الملف غير موقَّع بعد، ثم أدخل كود الترخيص. ولا يفتح الكاشير بدون اشتراك سارٍ: تظهر شاشة بعنوان الموقع وزر يفتحه. التثبيت لمستخدم الجهاز فلا يحتاج صلاحيات مدير، ويمكن أن يبدأ البرنامج مع ويندوز إن اخترت ذلك. وإزالة البرنامج تحذف البرنامج واختصاره، وتُبقي بيانات المحل.
 
-**الباقات:** أساسي ٤٤٩ جنيهاً شهرياً (٤٤٩٠ سنوياً)، احترافي ٦٩٩ (٦٩٩٠ سنوياً)، مؤسسات ١١٤٩ (١١٤٩٠ سنوياً)، والاشتراك السنوي يوفّر شهرين، والتجربة ١٥ يوماً. القائمة الكاملة والتجربة والتسجيل على الموقع: **https://xpo-copy.vercel.app**
+**الباقات:** أساسي ٤٤٩ جنيهاً شهرياً (٤٤٩٠ سنوياً)، احترافي ٦٩٩ (٦٩٩٠ سنوياً)، مؤسسات ١١٤٩ (١١٤٩٠ سنوياً)، والاشتراك السنوي يوفّر شهرين. والتجربة ١٥ يوماً على الموقع دون بطاقة، ولا توجد نسخة تجريبية في تطبيق الكاشير. القائمة الكاملة والتجربة والتسجيل على الموقع: **https://xpo-copy.vercel.app**
 
 **بُني بـ:** تطبيق الكاشير بلغة Rust مع Tauri، لأن الكاشير هو المكان الذي يكون فيه الانتظار خسارة: نافذة أصلية بلا محرك متصفح يُقلع، وكتابة محلية في قاعدة بيانات واحدة على الجهاز، فلا تنتظر البيعة شبكة. والنظام على الإنترنت بـ Next.js وReact مع PostgreSQL، لتُعرض الصفحات من الخادم سريعة على الهاتف، ويتبع النظامان التصميم نفسه والترجمات نفسها بالعربية والإنجليزية.
 
